@@ -13,6 +13,7 @@ const StartMenu: React.FC<StartMenuProps> = ({ onClose, onLaunch }) => {
     { id: 'modules', name: 'Modules', icon: 'fa-cubes' },
     { id: 'assistant', name: 'Core AI', icon: 'fa-robot' },
     { id: 'emotions', name: 'Emotions', icon: 'fa-heart-pulse' },
+    { id: 'build', name: 'Build Lab', icon: 'fa-screwdriver-wrench' },
     { id: 'profile', name: 'Identity', icon: 'fa-user-circle' },
     { id: 'settings', name: 'Settings', icon: 'fa-cog' },
   ];

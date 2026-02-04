@@ -8,8 +8,9 @@ import Dashboard from './pages/Dashboard';
 import Modules from './pages/Modules';
 import Assistant from './pages/Assistant';
 import Emotions from './pages/Emotions';
+import Build from './pages/Build';
 
-export type AppId = 'dashboard' | 'modules' | 'assistant' | 'emotions' | 'profile' | 'settings';
+export type AppId = 'dashboard' | 'modules' | 'assistant' | 'emotions' | 'build' | 'profile' | 'settings';
 
 interface WindowState {
   id: AppId;
@@ -27,6 +28,7 @@ const App: React.FC = () => {
     modules: { id: 'modules', title: 'Knowledge Modules', icon: 'fa-cubes', isOpen: false, isMinimized: false, isMaximized: false, zIndex: 10 },
     assistant: { id: 'assistant', title: 'Mechdyane Core AI', icon: 'fa-robot', isOpen: false, isMinimized: false, isMaximized: false, zIndex: 10 },
     emotions: { id: 'emotions', title: 'Emotion Log', icon: 'fa-heart-pulse', isOpen: false, isMinimized: false, isMaximized: false, zIndex: 10 },
+    build: { id: 'build', title: 'Build Lab', icon: 'fa-screwdriver-wrench', isOpen: false, isMinimized: false, isMaximized: false, zIndex: 10 },
     profile: { id: 'profile', title: 'User Profile', icon: 'fa-user-circle', isOpen: false, isMinimized: false, isMaximized: false, zIndex: 10 },
     settings: { id: 'settings', title: 'OS Settings', icon: 'fa-cog', isOpen: false, isMinimized: false, isMaximized: false, zIndex: 10 },
   });
@@ -97,6 +99,7 @@ const App: React.FC = () => {
               {win.id === 'modules' && <Modules />}
               {win.id === 'assistant' && <Assistant />}
               {win.id === 'emotions' && <Emotions />}
+              {win.id === 'build' && <Build />}
               {win.id === 'profile' && <div className="p-8">User Profile Content Coming Soon...</div>}
               {win.id === 'settings' && <div className="p-8">OS Settings Coming Soon...</div>}
             </Window>

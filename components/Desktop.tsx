@@ -12,6 +12,7 @@ const Desktop: React.FC<DesktopProps> = ({ onIconClick }) => {
     { id: 'modules', label: 'Modules', icon: 'fa-cubes', color: 'purple' },
     { id: 'assistant', label: 'Core AI', icon: 'fa-robot', color: 'emerald' },
     { id: 'emotions', label: 'Emotions', icon: 'fa-heart-pulse', color: 'rose' },
+    { id: 'build', label: 'Build Lab', icon: 'fa-screwdriver-wrench', color: 'sky' },
     { id: 'profile', label: 'Identity', icon: 'fa-user-circle', color: 'amber' },
   ];
 
